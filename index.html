@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lonas e Banners no Rio de Janeiro | Creative Printi</title>
+<meta name="description" content="Impressão de lonas e banners no Rio de Janeiro. Alta resolução, entrega em até 48h. Orçamento grátis pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --primary: #2563EB;
+  --primary-dark: #E05200;
+  --preto: #050505;
+  --cinza-escuro: #121212;
+  --cinza-mid: #1E1E1E;
+  --cinza-bg: #F8F9FA;
+  --cinza-texto: #4A4A4A;
+  --branco: #ffffff;
+  --radius: 16px;
+  --radius-sm: 8px;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Inter', sans-serif; color: var(--preto); background: var(--branco); overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, h4, h5, h6, .nav-cta, .btn-wa, .btn-white, .section-label, .proof-text strong, .hero-eyebrow, .tipo-tag, .mat-badge, .mat-uso { font-family: 'Outfit', sans-serif !important; }
+
+/* NAV */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 0 60px; height: 90px;
+  background: rgba(15,15,15,0.96); backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(37,99,235,0.18);
+}
+.logo img { height: 60px; width: auto; }
+.nav-cta {
+  background: var(--primary); color: var(--branco);
+  font-weight: 700; font-size: 14px; letter-spacing: .5px; text-transform: uppercase;
+  padding: 12px 28px; border-radius: 50px; text-decoration: none;
+  transition: all .3s ease;
+  box-shadow: 0 4px 15px rgba(37,99,235,0.3);
+}
+.nav-cta:hover { background: var(--primary-dark); transform: translateY(-2px); box-shadow: 0 6px 20px rgba(37,99,235,0.4); }
+
+/* HERO */
+.hero {
+  min-height: 100vh; background: var(--preto);
+  display: grid; grid-template-columns: 1fr 1fr;
+  align-items: center; padding: 72px 0 0;
+  overflow: hidden; position: relative;
+}
+.hero-left {
+  padding: 80px 64px 80px 60px;
+  position: relative; z-index: 2;
+}
+/* linha diagonal decorativa */
+.hero::before {
+  content: '';
+  position: absolute; top: 0; right: 48%;
+  width: 2px; height: 100%;
+  background: linear-gradient(to bottom, transparent, rgba(37,99,235,0.3), transparent);
+}
+
+.hero-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(37,99,235,0.12); border: 1px solid rgba(37,99,235,0.3);
+  color: var(--primary); font-family: 'Montserrat', sans-serif;
+  font-size: 11px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase;
+  padding: 7px 14px; border-radius: 2px; margin-bottom: 28px;
+  animation: fadeUp .5s ease both;
+}
+.hero h1 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: clamp(36px, 4.2vw, 62px);
+  font-weight: 900; line-height: 1.05; color: var(--branco);
+  margin-bottom: 22px;
+  animation: fadeUp .5s ease .1s both;
+}
+.hero h1 em { font-style: normal; color: var(--primary); }
+.hero-sub {
+  font-size: 16.5px; color: rgba(255,255,255,.6); line-height: 1.75;
+  margin-bottom: 40px; max-width: 480px;
+  animation: fadeUp .5s ease .2s both;
+}
+.hero-sub strong { color: rgba(255,255,255,.9); font-weight: 600; }
+
+.hero-cta-wrap {
+  display: flex; flex-direction: column; gap: 14px;
+  animation: fadeUp .5s ease .3s both;
+}
+.btn-wa {
+  display: inline-flex; align-items: center; justify-content: center; gap: 12px;
+  background: linear-gradient(135deg, var(--primary), #3B82F6); color: var(--branco);
+  font-weight: 800; font-size: 16px; text-transform: uppercase; letter-spacing: 1px;
+  padding: 20px 40px; border-radius: 50px; text-decoration: none;
+  transition: all .3s cubic-bezier(0.25, 0.8, 0.25, 1); width: fit-content;
+  box-shadow: 0 8px 25px rgba(37,99,235,.35), inset 0 2px 0 rgba(255,255,255,.2);
+}
+.btn-wa:hover { transform: translateY(-3px); box-shadow: 0 12px 35px rgba(37,99,235,.45), inset 0 2px 0 rgba(255,255,255,.2); }
+.btn-wa svg { width: 24px; height: 24px; fill: currentColor; flex-shrink: 0; }
+.hero-note { font-size: 13px; color: rgba(255,255,255,.5); padding-left: 10px; font-weight: 500; }
+
+/* hero stats */
+.hero-stats {
+  display: flex; gap: 0;
+  border-top: 1px solid rgba(255,255,255,.08); margin-top: 48px; padding-top: 32px;
+  animation: fadeUp .5s ease .4s both;
+}
+.hero-stat { flex: 1; padding-right: 24px; }
+.hero-stat + .hero-stat { padding-left: 24px; border-left: 1px solid rgba(255,255,255,.08); }
+.hero-stat strong {
+  display: block; font-family: 'Montserrat', sans-serif;
+  font-size: 26px; font-weight: 900; color: var(--primary); line-height: 1;
+  margin-bottom: 4px;
+}
+.hero-stat span { font-size: 11.5px; color: rgba(255,255,255,.38); text-transform: uppercase; letter-spacing: .5px; }
+
+/* HERO RIGHT - galeria tipo mosaico */
+.hero-right {
+  height: 100vh; position: relative; overflow: hidden;
+  animation: fadeIn .8s ease .2s both;
+}
+.hero-mosaic {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  height: 100%; gap: 3px;
+}
+.mosaic-item {
+  position: relative; overflow: hidden; background: var(--cinza-escuro);
+}
+.mosaic-item:first-child { grid-row: span 2; }
+.mosaic-item img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform .6s ease; display: block;
+}
+.mosaic-item:hover img { transform: scale(1.05); }
+.mosaic-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(37,99,235,.7) 0%, transparent 50%);
+  opacity: 0; transition: opacity .3s;
+}
+.mosaic-item:hover .mosaic-overlay { opacity: 1; }
+.mosaic-label {
+  position: absolute; bottom: 14px; left: 14px;
+  font-family: 'Outfit', sans-serif; font-size: 12px; font-weight: 800;
+  color: var(--branco); letter-spacing: .5px; text-transform: uppercase;
+  opacity: 0; transform: translateY(6px); transition: all .3s;
+}
+.mosaic-item:hover .mosaic-label { opacity: 1; transform: translateY(0); }
+
+/* placeholder colorido quando sem imagem */
+.mosaic-item.ph-1 { background: linear-gradient(135deg, #1a1a1a 0%, #2d1a0a 100%); }
+.mosaic-item.ph-2 { background: linear-gradient(135deg, #1e1208 0%, #3d2510 100%); }
+.mosaic-item.ph-3 { background: linear-gradient(135deg, #120f0a 0%, #2a1a08 100%); }
+.mosaic-item.ph-4 { background: linear-gradient(135deg, #1a1208 0%, #4a2e10 100%); }
+.mosaic-item.ph-5 { background: linear-gradient(135deg, #0f0f0f 0%, #2d1505 100%); }
+
+/* SVG placeholder inline */
+.ph-icon {
+  position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);
+  opacity: .12; width: 40%; max-width: 100px;
+}
+
+/* PROOF BAR */
+.proof-bar {
+  background: var(--primary); padding: 20px 60px;
+  display: flex; justify-content: center; align-items: center; flex-wrap: wrap;
+}
+.proof-item {
+  display: flex; align-items: center; gap: 10px;
+  padding: 6px 40px; border-right: 1px solid rgba(255,255,255,.25);
+}
+.proof-item:last-child { border-right: none; }
+.proof-icon { font-size: 22px; }
+.proof-text strong {
+  display: block; font-family: 'Montserrat', sans-serif;
+  font-size: 16px; font-weight: 900; color: var(--branco); line-height: 1;
+}
+.proof-text span {
+  font-size: 11px; font-weight: 600; color: rgba(255,255,255,.8);
+  text-transform: uppercase; letter-spacing: .4px;
+}
+
+/* BENEFÍCIOS */
+.beneficios { background: var(--cinza-bg); padding: 96px 60px; }
+.bene-inner { max-width: 1180px; margin: 0 auto; }
+.section-label {
+  font-family: 'Montserrat', sans-serif; font-size: 11px; font-weight: 700;
+  letter-spacing: 3px; text-transform: uppercase; color: var(--primary);
+  display: flex; align-items: center; gap: 10px; margin-bottom: 16px;
+}
+.section-label::before { content: ''; display: block; width: 28px; height: 2px; background: var(--primary); }
+.section-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: clamp(26px, 3.2vw, 44px); font-weight: 900; line-height: 1.1;
+  color: var(--preto); margin-bottom: 56px;
+}
+.section-title span { color: var(--primary); }
+
+.bene-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+}
+.bene-card {
+  background: var(--branco); border-radius: var(--radius); padding: 40px 32px;
+  border: 1px solid rgba(0,0,0,0.05); border-bottom: 4px solid transparent;
+  transition: all .3s cubic-bezier(0.25, 0.8, 0.25, 1); position: relative; overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+}
+.bene-card:hover { border-bottom-color: var(--primary); transform: translateY(-6px); box-shadow: 0 20px 40px rgba(0,0,0,.08); }
+.bene-card-num {
+  position: absolute; top: 16px; right: 20px;
+  font-family: 'Montserrat', sans-serif; font-size: 48px; font-weight: 900;
+  color: rgba(37,99,235,.06); line-height: 1;
+}
+.bene-icon {
+  width: 50px; height: 50px; background: rgba(37,99,235,.08); border-radius: 4px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; margin-bottom: 18px; transition: background .2s;
+}
+.bene-card:hover .bene-icon { background: rgba(37,99,235,.15); }
+.bene-card h3 {
+  font-family: 'Montserrat', sans-serif; font-size: 15px; font-weight: 800;
+  color: var(--preto); margin-bottom: 10px;
+}
+.bene-card p { font-size: 13.5px; color: var(--cinza-texto); line-height: 1.65; }
+
+/* TIPOS DE PRODUTO */
+.tipos { background: var(--preto); padding: 96px 60px; }
+.tipos-inner { max-width: 1180px; margin: 0 auto; }
+.tipos-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px; margin-top: 56px;
+}
+.tipo-card {
+  background: var(--cinza-escuro); padding: 36px 26px; border-radius: var(--radius-sm);
+  border-top: 3px solid transparent; transition: all .3s ease;
+  cursor: default; position: relative; margin-bottom: 3px;
+}
+.tipo-card:hover { border-top-color: var(--primary); background: var(--cinza-mid); transform: translateY(-5px); }
+.tipo-card h3 {
+  font-size: 16px; font-weight: 800;
+  color: var(--branco); margin-bottom: 10px;
+}
+.tipo-card p { font-size: 13px; color: rgba(255,255,255,.5); line-height: 1.6; }
+.tipo-tag {
+  display: inline-block; margin-top: 18px;
+  font-size: 10px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase;
+  color: var(--primary); padding: 4px 10px; border: 1px solid rgba(37,99,235,.3);
+  border-radius: 50px;
+}
+
+/* GALERIA */
+.galeria { background: var(--cinza-bg); padding: 96px 60px; }
+.galeria-inner { max-width: 1180px; margin: 0 auto; }
+.galeria-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  grid-auto-rows: 360px;
+  gap: 16px; margin-top: 56px;
+}
+.galeria-item {
+  position: relative; overflow: hidden; border-radius: var(--radius);
+  background: var(--cinza-escuro);
+}
+.galeria-item:first-child { grid-row: span 2; }
+.galeria-item img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s cubic-bezier(0.25, 0.8, 0.25, 1); }
+.galeria-item:hover img { transform: scale(1.08); }
+.galeria-cap {
+  position: absolute; bottom: 0; left: 0; right: 0;
+  padding: 24px 20px 20px;
+  background: linear-gradient(to top, rgba(0,0,0,.9) 0%, transparent 100%);
+}
+.galeria-cap span {
+  font-size: 12px; font-weight: 800;
+  color: var(--branco); text-transform: uppercase; letter-spacing: 1px;
+}
+/* placeholders galeria */
+.gp-1 { background: linear-gradient(135deg, #1f1208 0%, #3d2410 100%); }
+.gp-2 { background: linear-gradient(135deg, #1a1005 0%, #2d1a08 100%); }
+.gp-3 { background: linear-gradient(135deg, #0f0c05 0%, #251508 100%); }
+.gp-4 { background: linear-gradient(135deg, #1a1208 0%, #381e0a 100%); }
+.gp-5 { background: linear-gradient(135deg, #120e06 0%, #2a1a08 100%); }
+
+.gp-label {
+  position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);
+  font-family: 'Montserrat', sans-serif; font-size: 13px; font-weight: 800;
+  color: rgba(37,99,235,.4); text-transform: uppercase; letter-spacing: 2px;
+  text-align: center;
+}
+
+/* CTA SECTION */
+.cta-section {
+  background: var(--primary); padding: 96px 60px; text-align: center;
+  position: relative; overflow: hidden;
+}
+.cta-section::before {
+  content: '';
+  position: absolute; inset: 0;
+  background-image: linear-gradient(rgba(255,255,255,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.06) 1px, transparent 1px);
+  background-size: 48px 48px; pointer-events: none;
+}
+.cta-inner { position: relative; z-index: 2; max-width: 680px; margin: 0 auto; }
+.cta-section h2 {
+  font-family: 'Montserrat', sans-serif;
+  font-size: clamp(28px, 3.8vw, 52px); font-weight: 900;
+  color: var(--branco); line-height: 1.1; margin-bottom: 18px;
+}
+.cta-section p { font-size: 17px; color: rgba(255,255,255,.88); line-height: 1.7; margin-bottom: 40px; }
+.btn-white {
+  display: inline-flex; align-items: center; justify-content: center; gap: 12px;
+  background: var(--branco); color: var(--primary);
+  font-weight: 800; font-size: 16px; text-transform: uppercase; letter-spacing: 1px;
+  padding: 20px 48px; border-radius: 50px; text-decoration: none;
+  box-shadow: 0 4px 20px rgba(0,0,0,.15); transition: all .3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+.btn-white:hover { transform: translateY(-3px); box-shadow: 0 12px 35px rgba(0,0,0,.25); }
+.btn-white svg { width: 22px; height: 22px; fill: currentColor; }
+.cta-note { margin-top: 16px; font-size: 13px; color: rgba(255,255,255,.7); font-weight: 500; }
+
+/* FAQ */
+.faq { background: var(--preto); padding: 96px 60px; }
+.faq-inner { max-width: 780px; margin: 0 auto; }
+.faq-item { border-bottom: 1px solid rgba(255,255,255,.08); }
+.faq-btn {
+  width: 100%; background: none; border: none; padding: 22px 0;
+  cursor: pointer; display: flex; justify-content: space-between; align-items: center;
+  gap: 20px; text-align: left; color: var(--branco);
+  font-family: 'Montserrat', sans-serif; font-size: 14.5px; font-weight: 700;
+  transition: color .2s;
+}
+.faq-btn:hover { color: var(--primary); }
+.faq-icon {
+  width: 26px; height: 26px; border-radius: 50%;
+  background: rgba(37,99,235,.12); display: flex; align-items: center; justify-content: center;
+  color: var(--primary); font-size: 18px; flex-shrink: 0;
+  transition: transform .3s, background .2s;
+}
+.faq-item.open .faq-icon { transform: rotate(45deg); background: var(--primary); color: var(--branco); }
+.faq-answer {
+  max-height: 0; overflow: hidden;
+  transition: max-height .35s ease, padding .35s ease;
+  font-size: 14px; color: rgba(255,255,255,.48); line-height: 1.75;
+}
+.faq-item.open .faq-answer { max-height: 200px; padding-bottom: 22px; }
+
+/* FOOTER */
+footer {
+  background: #080808; padding: 48px 60px 32px;
+  border-top: 1px solid rgba(37,99,235,.12);
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 20px;
+}
+footer img { height: 55px; }
+.footer-links { display: flex; gap: 28px; }
+.footer-links a { font-size: 13px; color: rgba(255,255,255,.3); text-decoration: none; transition: color .2s; }
+.footer-links a:hover { color: var(--primary); }
+.footer-copy { font-size: 12px; color: rgba(255,255,255,.2); }
+
+/* WA FLOAT */
+.wa-float {
+  position: fixed; bottom: 26px; right: 26px; z-index: 300;
+  width: 58px; height: 58px; background: #25D366; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 4px 20px rgba(37,211,102,.45); text-decoration: none;
+  transition: transform .2s; animation: waPulse 2.5s ease-in-out infinite;
+}
+.wa-float:hover { transform: scale(1.1); }
+.wa-float svg { width: 27px; height: 27px; fill: #fff; }
+
+@keyframes waPulse {
+  0%,100% { box-shadow: 0 4px 20px rgba(37,211,102,.45); }
+  50% { box-shadow: 0 4px 28px rgba(37,211,102,.7), 0 0 0 7px rgba(37,211,102,.1); }
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; } to { opacity: 1; }
+}
+
+/* MATERIAIS RÍGIDOS */
+.rigidos { background: var(--cinza-bg); padding: 96px 60px; }
+.rigidos-inner { max-width: 1180px; margin: 0 auto; }
+
+.rigidos-intro {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 60px;
+  align-items: center; margin-bottom: 64px;
+}
+.rigidos-intro-text .section-title { margin-bottom: 16px; }
+.rigidos-intro-text p { font-size: 15.5px; color: var(--cinza-texto); line-height: 1.75; }
+
+.rigidos-destaque {
+  background: var(--preto); padding: 32px 28px;
+  border-left: 3px solid var(--primary); border-radius: 0 3px 3px 0;
+}
+.rigidos-destaque p {
+  font-family: 'Montserrat', sans-serif; font-size: 15px; font-weight: 700;
+  color: var(--branco); line-height: 1.6;
+}
+.rigidos-destaque p em { font-style: normal; color: var(--primary); }
+.rigidos-destaque span {
+  display: block; margin-top: 12px; font-size: 12.5px;
+  color: rgba(255,255,255,.4); font-family: 'Open Sans', sans-serif; font-weight: 400;
+}
+
+/* cards de material — layout comparativo com especificações técnicas */
+.mat-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 3px;
+}
+.mat-card {
+  background: var(--branco); padding: 0; border-radius: var(--radius);
+  border: 1px solid #e6e4e0; overflow: hidden;
+  transition: transform .3s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow .3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+.mat-card:hover { transform: translateY(-6px); box-shadow: 0 16px 40px rgba(0,0,0,.08); }
+
+.mat-header {
+  padding: 24px 26px 20px;
+  border-bottom: 1px solid #f0eeea;
+  display: flex; align-items: flex-start; gap: 14px;
+}
+.mat-icon-wrap {
+  width: 44px; height: 44px; border-radius: 3px; flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center; font-size: 20px;
+  background: rgba(37,99,235,.08); transition: background .2s;
+}
+.mat-card:hover .mat-icon-wrap { background: rgba(37,99,235,.15); }
+.mat-header-text h3 {
+  font-family: 'Montserrat', sans-serif; font-size: 15px; font-weight: 900;
+  color: var(--preto); margin-bottom: 4px; line-height: 1.2;
+}
+.mat-badge {
+  display: inline-block; font-family: 'Montserrat', sans-serif;
+  font-size: 10px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase;
+  color: var(--primary); padding: 2px 8px; border: 1px solid rgba(37,99,235,.3);
+  border-radius: 2px;
+}
+
+.mat-body { padding: 20px 26px; }
+.mat-desc { font-size: 13.5px; color: var(--cinza-texto); line-height: 1.65; margin-bottom: 20px; }
+
+.mat-specs { display: flex; flex-direction: column; gap: 8px; margin-bottom: 20px; }
+.mat-spec {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 12.5px; color: #444;
+}
+.mat-spec::before {
+  content: ''; display: block; width: 6px; height: 6px;
+  background: var(--primary); border-radius: 50%; flex-shrink: 0;
+}
+
+.mat-usos {
+  display: flex; flex-wrap: wrap; gap: 6px; padding-top: 18px;
+  border-top: 1px solid #f0eeea;
+}
+.mat-uso {
+  font-size: 11px; font-weight: 700; font-family: 'Montserrat', sans-serif;
+  letter-spacing: .5px; text-transform: uppercase;
+  background: var(--cinza-bg); color: #555;
+  padding: 4px 10px; border-radius: 2px;
+  transition: background .2s, color .2s;
+}
+.mat-card:hover .mat-uso { background: rgba(37,99,235,.08); color: var(--primary); }
+
+/* MOBILE */
+@media(max-width:960px){
+  nav { padding: 0 24px; }
+  .hero { grid-template-columns: 1fr; }
+  .hero-right { display: none; }
+  .hero-left { padding: 88px 24px 60px; }
+  .proof-bar { padding: 18px 24px; }
+  .proof-item { padding: 6px 20px; }
+  .beneficios, .tipos, .rigidos, .galeria, .cta-section, .faq { padding: 70px 24px; }
+  .rigidos-intro { grid-template-columns: 1fr; gap: 28px; }
+  .mat-grid { grid-template-columns: 1fr 1fr; }
+  .bene-grid { grid-template-columns: 1fr 1fr; }
+  .tipos-grid { grid-template-columns: 1fr 1fr; }
+  .galeria-grid { grid-template-columns: 1fr 1fr; grid-auto-rows: minmax(280px, auto); }
+  .galeria-item:first-child { grid-row: span 1; grid-column: span 2; }
+  .galeria-item:last-child:nth-child(odd) { grid-column: span 2; }
+  footer { padding: 40px 24px 28px; flex-direction: column; align-items: flex-start; }
+}
+@media(max-width:600px){
+  .bene-grid, .tipos-grid, .mat-grid { grid-template-columns: 1fr; }
+  .galeria-grid { grid-template-columns: 1fr; grid-auto-rows: 320px; }
+  .galeria-item:first-child { grid-row: span 1; grid-column: span 1; }
+  .galeria-item:last-child:nth-child(odd) { grid-column: span 1; }
+  .hero-stats { gap: 0; }
+  .proof-bar { flex-direction: column; align-items: flex-start; gap: 0; }
+  .proof-item { border-right: none; border-bottom: 1px solid rgba(255,255,255,.2); width: 100%; padding: 10px 0; }
+  .proof-item:last-child { border-bottom: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">
+    <img src="./Marca%20d'agua%20insta%20-%20branco.png" alt="Creative Printi">
+  </div>
+  <a href="https://wa.me/5521966021918?text=Olá,%20vim%20pelo%20site%20e%20quero%20orçamento%20de%20Lonas%20e%20Banners!" class="nav-cta" target="_blank" rel="noopener">💬 Orçamento Grátis</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-eyebrow">📍 Rio de Janeiro · Entrega Rápida</div>
+    <h1>Lonas e Banners<br>que <em>Vendem</em><br>por Você</h1>
+    <p class="hero-sub">
+      Impressão em alta resolução para fachadas, eventos, obras e PDV.
+      <strong>Cores vivas, acabamento impecável</strong> e resistência para enfrentar sol, vento e chuva no Rio.
+    </p>
+    <div class="hero-cta-wrap">
+      <a href="https://wa.me/5521966021918?text=Olá,%20vim%20pelo%20site%20e%20quero%20orçamento%20de%20Lonas%20e%20Banners!" class="btn-wa" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Pedir Orçamento Agora
+      </a>
+      <span class="hero-note">⚡ Resposta em até 1 hora · Sem compromisso</span>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <strong>48h</strong>
+        <span>Prazo de entrega</span>
+      </div>
+      <div class="hero-stat">
+        <strong>+500</strong>
+        <span>Clientes no RJ</span>
+      </div>
+      <div class="hero-stat">
+        <strong>100%</strong>
+        <span>Personalizado</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mosaico Hero -->
+  <div class="hero-right">
+    <div class="hero-mosaic">
+      <div class="mosaic-item">
+        <img src="img_Lonas/Lona%20em%20Outdoor%20(1).jpeg" alt="Lona em Outdoor">
+        <div class="mosaic-overlay"></div><div class="mosaic-label">Fachadas</div>
+      </div>
+      <div class="mosaic-item">
+        <img src="img_Lonas/WhatsApp%20Image%202023-11-21%20at%2016.30.43%20(1).jpeg" alt="Banner Impresso">
+        <div class="mosaic-overlay"></div><div class="mosaic-label">Banners</div>
+      </div>
+      <div class="mosaic-item">
+        <img src="img_Lonas/lona%20Sanet%20(1).jpeg" alt="Lona Evento">
+        <div class="mosaic-overlay"></div><div class="mosaic-label">Lonas Sanet</div>
+      </div>
+      <div class="mosaic-item">
+        <img src="img_Lonas/placas%20de%20sinaliza%C3%A7%C3%A3o%20de%20shopping%20com%20adesivo%20refletivo%20(1).jpeg" alt="Sinalização Shopping">
+        <div class="mosaic-overlay"></div><div class="mosaic-label">Sinalização Refletiva</div>
+      </div>
+      <div class="mosaic-item">
+        <img src="img_Lonas/roleta%20MDF%20%20(2).jpeg" alt="PDV Display">
+        <div class="mosaic-overlay"></div><div class="mosaic-label">PDV & Displays</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROOF BAR -->
+<div class="proof-bar">
+  <div class="proof-item"><div class="proof-icon">🖨️</div><div class="proof-text"><strong>Alta Resolução</strong><span>Impressão fotográfica</span></div></div>
+  <div class="proof-item"><div class="proof-icon">🌧️</div><div class="proof-text"><strong>Resistente</strong><span>Sol, chuva e vento</span></div></div>
+  <div class="proof-item"><div class="proof-icon">⚡</div><div class="proof-text"><strong>Entrega 48h</strong><span>Para todo o RJ</span></div></div>
+  <div class="proof-item"><div class="proof-icon">📐</div><div class="proof-text"><strong>Qualquer Tamanho</strong><span>Pequeno ao gigante</span></div></div>
+</div>
+
+<!-- BENEFÍCIOS -->
+<section class="beneficios">
+  <div class="bene-inner">
+    <div class="section-label">Por que escolher a Creative Printi</div>
+    <h2 class="section-title">Sua Lona Impressa com<br><span>Qualidade que Dura</span></h2>
+    <div class="bene-grid">
+      <div class="bene-card">
+        <div class="bene-card-num">01</div>
+        <div class="bene-icon">🎨</div>
+        <h3>Cores que Saltam aos Olhos</h3>
+        <p>Impressão solvente e UV com perfis de cor calibrados. O que você vê no arquivo é o que aparece na rua — sem surpresas na entrega.</p>
+      </div>
+      <div class="bene-card">
+        <div class="bene-card-num">02</div>
+        <div class="bene-icon">🏗️</div>
+        <h3>Acabamento Profissional</h3>
+        <p>Ilhoses reforçados, costura dupla, dobra e solda em lona de alta gramatura. Detalhes que fazem diferença quando o vento bate.</p>
+      </div>
+      <div class="bene-card">
+        <div class="bene-card-num">03</div>
+        <div class="bene-icon">📐</div>
+        <h3>Qualquer Medida</h3>
+        <p>Do banner de mesa ao outdoor de fachada. Produzimos de 30cm a vários metros sem perda de qualidade de imagem.</p>
+      </div>
+      <div class="bene-card">
+        <div class="bene-card-num">04</div>
+        <div class="bene-icon">⚡</div>
+        <h3>Entrega Expressa</h3>
+        <p>Prazo padrão de 48h após aprovação. Pedidos urgentes? Fale com a gente — resolvemos no mesmo dia ou em 24h.</p>
+      </div>
+      <div class="bene-card">
+        <div class="bene-card-num">05</div>
+        <div class="bene-icon">🎯</div>
+        <h3>Arte Inclusa</h3>
+        <p>Sem arquivo? Sem problema. Nossa equipe de design cria ou adapta sua arte sem custo adicional para layouts simples.</p>
+      </div>
+      <div class="bene-card">
+        <div class="bene-card-num">06</div>
+        <div class="bene-icon">📦</div>
+        <h3>Entrega em Todo RJ</h3>
+        <p>Entregamos em Higienópolis e em toda a cidade do Rio. Ou retire no nosso estúdio com hora marcada.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TIPOS DE LONA -->
+<section class="tipos">
+  <div class="tipos-inner">
+    <div class="section-label" style="color:var(--primary)">Tipos de produto</div>
+    <h2 class="section-title" style="color:var(--branco)">Qual Lona é <span>Certa para Você?</span></h2>
+    <div class="tipos-grid">
+      <div class="tipo-card">
+        <h3>Lona Vinílica</h3>
+        <p>Ideal para fachadas e fechamentos de obra. Alta durabilidade, resistência UV e excelente custo-benefício.</p>
+        <div class="tipo-tag">Fachadas · Obras</div>
+      </div>
+      <div class="tipo-card">
+        <h3>Banner em Lona</h3>
+        <p>Banners para lojas, eventos e pontos de venda. Fácil montagem com varão ou ilhoses reforçados.</p>
+        <div class="tipo-tag">Lojas · Eventos</div>
+      </div>
+      <div class="tipo-card">
+        <h3>Lona Backlight</h3>
+        <p>Translúcida para caixas de luz. Visibilidade máxima dia e noite em shoppings, metrô e fachadas iluminadas.</p>
+        <div class="tipo-tag">Caixas de Luz</div>
+      </div>
+      <div class="tipo-card">
+        <h3>Lona Mesh</h3>
+        <p>Perfurada para instalações em andaimes e fachadas com vento. Mantém a cor sem pressão excessiva na estrutura.</p>
+        <div class="tipo-tag">Andaimes · Outdoor</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MATERIAIS RÍGIDOS COM IMPRESSÃO UV -->
+<section class="rigidos">
+  <div class="rigidos-inner">
+
+    <div class="rigidos-intro">
+      <div class="rigidos-intro-text">
+        <div class="section-label">Além da lona</div>
+        <h2 class="section-title">Impressão em<br><span>Materiais Rígidos</span></h2>
+        <p>Nem sempre a lona é a solução ideal. Para comunicação de alto impacto, longa durabilidade ou acabamento premium, trabalhamos com substratos rígidos em PS, PVC expandido e outros painéis — todos com impressão UV direta que garante cor perfeita sem necessidade de laminação.</p>
+      </div>
+      <div class="rigidos-destaque">
+        <p>Com a impressão <em>UV direta</em>, tintamos qualquer superfície rígida com resolução fotográfica. O resultado seca instantaneamente, resiste a arranhões e dispensa etapas de acabamento adicionais.</p>
+        <span>Tecnologia UV cura a tinta com luz ultravioleta no momento da impressão — sem solventes, sem espera.</span>
+      </div>
+    </div>
+
+    <div class="mat-grid">
+
+      <!-- PS -->
+      <div class="mat-card">
+        <div class="mat-header">
+          <div class="mat-icon-wrap">🧱</div>
+          <div class="mat-header-text">
+            <h3>PS Cristal e PS Branco</h3>
+            <div class="mat-badge">Poliestireno</div>
+          </div>
+        </div>
+        <div class="mat-body">
+          <p class="mat-desc">Painel de poliestireno leve e rígido, disponível em versão cristal (transparente) e branco opaco. Excelente custo-benefício para PDV, displays e sinalização interna de curta a média duração.</p>
+          <div class="mat-specs">
+            <div class="mat-spec">Espessuras: 0,5mm a 3mm</div>
+            <div class="mat-spec">Leve e fácil de cortar e dobrar</div>
+            <div class="mat-spec">Impressão UV direta com cores vivas</div>
+            <div class="mat-spec">Ideal para uso interno</div>
+          </div>
+          <div class="mat-usos">
+            <span class="mat-uso">PDV</span>
+            <span class="mat-uso">Displays</span>
+            <span class="mat-uso">Wobbler</span>
+            <span class="mat-uso">Sinalização</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- PVC EXPANDIDO -->
+      <div class="mat-card">
+        <div class="mat-header">
+          <div class="mat-icon-wrap">📦</div>
+          <div class="mat-header-text">
+            <h3>PVC Expandido (Forex)</h3>
+            <div class="mat-badge">Alta Durabilidade</div>
+          </div>
+        </div>
+        <div class="mat-body">
+          <p class="mat-desc">Painel de PVC celular espumado, também conhecido como Forex ou Sintra. Rígido, leve e com superfície lisa perfeita para impressão UV. Resistente à umidade e ao ambiente externo, é o material mais versátil da comunicação visual.</p>
+          <div class="mat-specs">
+            <div class="mat-spec">Espessuras: 2mm, 3mm, 5mm e 10mm</div>
+            <div class="mat-spec">Resistente à umidade e ao sol</div>
+            <div class="mat-spec">Fácil instalação com parafuso ou fita</div>
+            <div class="mat-spec">Interno e externo</div>
+          </div>
+          <div class="mat-usos">
+            <span class="mat-uso">Placas</span>
+            <span class="mat-uso">Fachadas</span>
+            <span class="mat-uso">Totens</span>
+            <span class="mat-uso">Exposição</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- IMPRESSÃO UV EM RÍGIDOS -->
+      <div class="mat-card">
+        <div class="mat-header">
+          <div class="mat-icon-wrap">🖨️</div>
+          <div class="mat-header-text">
+            <h3>Impressão UV em Rígidos</h3>
+            <div class="mat-badge">Tecnologia UV</div>
+          </div>
+        </div>
+        <div class="mat-body">
+          <p class="mat-desc">Além do PS e PVC, nosso equipamento UV imprime diretamente em ACM, MDF, madeira, vidro, metal, acrílico e qualquer superfície plana rígida. Resolução fotográfica, aderência total e cura instantânea sem solventes.</p>
+          <div class="mat-specs">
+            <div class="mat-spec">Impressão em qualquer superfície rígida</div>
+            <div class="mat-spec">Resolução até 1440 dpi</div>
+            <div class="mat-spec">Cores fiéis ao Pantone</div>
+            <div class="mat-spec">Resistente a arranhões e UV</div>
+          </div>
+          <div class="mat-usos">
+            <span class="mat-uso">ACM</span>
+            <span class="mat-uso">MDF</span>
+            <span class="mat-uso">Vidro</span>
+            <span class="mat-uso">Metal</span>
+            <span class="mat-uso">Acrílico</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section class="galeria">
+  <div class="galeria-inner">
+    <div class="section-label">Nossos trabalhos</div>
+    <h2 class="section-title">Resultados que<br><span>Falam por Si</span></h2>
+    <div class="galeria-grid">
+      <div class="galeria-item">
+        <img src="img_Lonas/707e6f64-6f0a-4348-818a-897328fb5493.jfif" alt="Fachada Grande Formato">
+        <div class="galeria-cap"><span>Fachada Grande Formato</span></div>
+      </div>
+      <div class="galeria-item">
+        <img src="img_Lonas/Lona%20colada%20(4).jpeg" alt="Lona Colada na Estrutura">
+        <div class="galeria-cap"><span>Lona Aplicada</span></div>
+      </div>
+      <div class="galeria-item">
+        <img src="img_Lonas/WhatsApp%20Image%202023-01-28%20at%2019.06.06%20(1).jpeg" alt="Banner com Ilhós">
+        <div class="galeria-cap"><span>Painel com Ilhós</span></div>
+      </div>
+      <div class="galeria-item">
+        <img src="img_Lonas/WhatsApp%20Image%202023-01-28%20at%2019.19.26.jpeg" alt="Painel Lona Fosca">
+        <div class="galeria-cap"><span>Painel Lona Fosca Antirreflexo</span></div>
+      </div>
+      <div class="galeria-item">
+        <img src="img_Lonas/WhatsApp%20Image%202023-01-29%20at%2009.46.55%20(4).jpeg" alt="Lona para Estrutura Reforçada">
+        <div class="galeria-cap"><span>Cobertura Toldo/Estrutura</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="cta-inner">
+    <h2>Precisa de Lonas<br>ou Banners no RJ?</h2>
+    <p>Fale agora pelo WhatsApp, envie suas medidas e receba um orçamento detalhado em minutos. Sem enrolação, sem burocracia.</p>
+    <a href="https://wa.me/5521966021918?text=Olá,%20vim%20pelo%20site%20e%20quero%20orçamento%20de%20Lonas%20e%20Banners!" class="btn-white" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      Quero Meu Orçamento Agora
+    </a>
+    <p class="cta-note">⚡ Resposta em até 1 hora · (21) 96602-1918</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="faq-inner">
+    <div class="section-label" style="color:var(--primary)">Dúvidas Frequentes</div>
+    <h2 class="section-title" style="color:var(--branco)">Perguntas sobre <span>Lonas e Banners</span></h2>
+    <div style="margin-top:40px">
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">Qual o tamanho mínimo e máximo de impressão?<div class="faq-icon">+</div></button>
+        <div class="faq-answer">Trabalhamos desde banners de mesa (30x70cm) até lonas de fachada de grandes dimensões. Para medidas acima de 5m, consulte nossa equipe para verificar emendas e acabamento.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">Preciso enviar arquivo pronto ou vocês fazem a arte?<div class="faq-icon">+</div></button>
+        <div class="faq-answer">Aceitamos os dois. Se tiver arquivo, envie em AI, PDF ou PNG em alta resolução (mínimo 100dpi no tamanho final). Se não tiver, nossa equipe cria a arte sem custo adicional para layouts simples.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">Qual lona é mais indicada para uso externo?<div class="faq-icon">+</div></button>
+        <div class="faq-answer">Para uso externo recomendamos lona vinílica 440g com impressão solvente ou eco-solvente. Para locais com muito vento, a lona mesh (perfurada) é a melhor opção, pois reduz a resistência ao ar.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-btn" onclick="toggleFaq(this)">Vocês fazem entrega no local ou só retirada?<div class="faq-icon">+</div></button>
+        <div class="faq-answer">Fazemos entrega via motoboy para toda a cidade do Rio de Janeiro e também há opção de retirada no nosso estúdio em Higienópolis. Consulte o valor do frete para sua região.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <img src="./Marca%20d'agua%20insta%20-%20branco.png" alt="Creative Printi">
+  <div class="footer-links">
+    <a href="https://wa.me/5521966021918" target="_blank">(21) 96602-1918</a>
+    <a href="/cdn-cgi/l/email-protection#5e3d31333b2c3d373f321e3d2c3b3f2a37283b2e2c37302a37703d3133703c2c"><span class="__cf_email__" data-cfemail="5e3d31333b2c3d373f321e3d2c3b3f2a37283b2e2c37302a37703d3133703c2c">[email&#160;protected]</span></a>
+    <a href="https://www.instagram.com/creativeprintisign/" target="_blank">Instagram</a>
+  </div>
+  <p class="footer-copy">© 2025 Creative Printi · Higienópolis, Rio de Janeiro</p>
+</footer>
+
+<!-- WA FLOAT -->
+<a href="https://wa.me/5521966021918?text=Olá,%20vim%20pelo%20site%20e%20quero%20orçamento%20de%20Lonas%20e%20Banners!" class="wa-float" target="_blank" rel="noopener">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+function toggleFaq(btn){
+  const item=btn.parentElement, isOpen=item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(el=>el.classList.remove('open'));
+  if(!isOpen) item.classList.add('open');
+}
+const io=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){e.target.style.opacity='1';e.target.style.transform='translateY(0)';io.unobserve(e.target);}
+  });
+},{threshold:.08});
+document.querySe
